@@ -1,0 +1,134 @@
+{
+ "items": [
+  {
+   "date": "2026-12-04",
+   "type": "Acquisition",
+   "title": "F5 to acquire Israeli cybersecurity co Zenity for $900m",
+   "amount": "$900M",
+   "company": "Zenity",
+   "sector": "Cybersecurity",
+   "source": "Globes",
+   "url": "https://en.globes.co.il/en/article-1001566344#utm_source=RSS"
+  },
+  {
+   "date": "2026-12-02",
+   "type": "Layoffs",
+   "title": "Playtika to lay off another 15% of employees",
+   "amount": "",
+   "company": "",
+   "sector": "Other tech",
+   "source": "Globes",
+   "url": "https://en.globes.co.il/en/article-1001566002#utm_source=RSS"
+  },
+  {
+   "date": "2026-12-02",
+   "type": "Funding",
+   "title": "Ora raises $75m to redesign Internet for AI agents",
+   "amount": "$75M",
+   "company": "",
+   "sector": "Other tech",
+   "source": "Globes",
+   "url": "https://en.globes.co.il/en/article-1001565987#utm_source=RSS"
+  },
+  {
+   "date": "2026-12-02",
+   "type": "Funding",
+   "title": "Cyberstarts raises $460m for follow-on investments",
+   "amount": "$460M",
+   "company": "",
+   "sector": "Cybersecurity",
+   "source": "Globes",
+   "url": "https://en.globes.co.il/en/article-1001565947#utm_source=RSS"
+  },
+  {
+   "date": "2026-12-01",
+   "type": "Funding",
+   "title": "Cloud backup co Eon raises $250m at $7b valuation",
+   "amount": "$250M",
+   "company": "",
+   "sector": "Other tech",
+   "source": "Globes",
+   "url": "https://en.globes.co.il/en/article-1001565782#utm_source=RSS"
+  },
+  {
+   "date": "2026-12-01",
+   "type": "Funding",
+   "title": "Israeli startups raised over $900m in November",
+   "amount": "$900M",
+   "company": "",
+   "sector": "Other tech",
+   "source": "Globes",
+   "url": "https://en.globes.co.il/en/article-1001565774#utm_source=RSS"
+  },
+  {
+   "date": "2026-11-26",
+   "type": "Funding",
+   "title": "Israeli Sony spin-off Altair raises $100m",
+   "amount": "$100M",
+   "company": "",
+   "sector": "Other tech",
+   "source": "Globes",
+   "url": "https://en.globes.co.il/en/article-1001565167#utm_source=RSS"
+  },
+  {
+   "date": "2026-11-24",
+   "type": "Funding",
+   "title": "AI agents data infrastructure co Zipher raises $53m",
+   "amount": "$53M",
+   "company": "",
+   "sector": "Other tech",
+   "source": "Globes",
+   "url": "https://en.globes.co.il/en/article-1001564675#utm_source=RSS"
+  },
+  {
+   "date": "2026-11-24",
+   "type": "Acquisition",
+   "title": "Should CrowdStrike-Zscaler merger alarm Israel’s cyber firms?",
+   "amount": "",
+   "company": "",
+   "sector": "Cybersecurity",
+   "source": "Globes",
+   "url": "https://en.globes.co.il/en/article-1001564659#utm_source=RSS"
+  },
+  {
+   "date": "2026-11-24",
+   "type": "Funding",
+   "title": "Gideon Tadmor's Numerios raises capital at NIS 1.2b valuation",
+   "amount": "NIS 1.2B",
+   "company": "",
+   "sector": "Other tech",
+   "source": "Globes",
+   "url": "https://en.globes.co.il/en/article-1001564644#utm_source=RSS"
+  },
+  {
+   "date": "2026-11-23",
+   "type": "Acquisition",
+   "title": "One Technologies buys control of Peax Solutions from FIMI",
+   "amount": "",
+   "company": "",
+   "sector": "Other tech",
+   "source": "Globes",
+   "url": "https://en.globes.co.il/en/article-1001564469#utm_source=RSS"
+  },
+  {
+   "date": "2026-11-19",
+   "type": "Layoffs",
+   "title": "Intel implementing more layoffs - report",
+   "amount": "",
+   "company": "",
+   "sector": "Other tech",
+   "source": "Globes",
+   "url": "https://en.globes.co.il/en/article-1001564120#utm_source=RSS"
+  },
+  {
+   "date": "2026-11-19",
+   "type": "Acquisition",
+   "title": "Amazon nears deal to buy Decart for over $7b",
+   "amount": "$7B",
+   "company": "",
+   "sector": "Other tech",
+   "source": "Globes",
+   "url": "https://en.globes.co.il/en/article-1001564112#utm_source=RSS"
+  }
+ ]
+}

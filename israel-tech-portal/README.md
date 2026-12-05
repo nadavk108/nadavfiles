@@ -1,7 +1,7 @@
 # Israel Tech Portal
 
 A free, mobile-first site for Israeli tech: news, companies by sector, and who is hiring.
-Status: **Step 1 of 6 (seed list), waiting for Nadav's review.**
+Status: **working v0 site** (seed list, jobs, news feed). Live preview: https://claude.ai/artifact/299i1Q3ucXa1LjMLyGYy7g
 
 ## Files
 
@@ -12,9 +12,23 @@ Status: **Step 1 of 6 (seed list), waiting for Nadav's review.**
 | `data/candidates.psv` | Raw candidate list before corrections. |
 | `data/site_check.csv` | Automatic website check: status, redirect target, title, meta description. |
 | `scripts/check_sites.py` | Runs the website check. |
+| `scripts/fetch_jobs.py` | Finds each company's job board (Greenhouse, Lever, Ashby, Comeet, SmartRecruiters) and pulls open jobs. |
+| `scripts/fetch_news.py` | Pulls the Globes RSS feed and keeps funding, acquisition, IPO, layoff and closure items. |
+| `scripts/build_site.py` | Builds `site/data.json`. |
+| `site/` | The website. |
 | `scripts/build_seed.py` | Applies the corrections and builds the seed list. All manual decisions live here, with sources. |
 
-Rebuild: `python3 scripts/check_sites.py data/candidates.psv data/site_check.csv && python3 scripts/build_seed.py`
+Rebuild everything:
+
+```
+python3 scripts/check_sites.py data/candidates.psv data/site_check.csv
+python3 scripts/build_seed.py     # seed list
+python3 scripts/fetch_jobs.py     # job boards + open jobs (about 10 minutes)
+python3 scripts/fetch_news.py     # news feed (adds new items, keeps old ones)
+python3 scripts/build_site.py     # site/data.json
+```
+
+The site is `site/index.html` + `site/data.json`: static files, any host works (Vercel, Netlify, GitHub Pages).
 
 ## How the list was made (Dec 5, 2026)
 

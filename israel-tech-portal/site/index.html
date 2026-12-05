@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Israel Tech Portal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work tool for job seekers and people who follow Israeli tech; calm, dense, fast on a phone
+   IDEA a transit departures board: every company is a line, open jobs are the trains leaving now
+   PICTURE the board itself: sector "lines" with live hiring counts, then rows of companies
+   COLOUR deep transit green header, white board, lime-white highlights, coral for layoffs and closures
+   TYPE Inter Tight 700 for names and numbers, Inter for text
+   LAYOUT green band with title and three sector lines; tabs; one column list; company page as a single column */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1513);--ink:light-dark(#0d1f1b,#e8efe9);--mute:light-dark(#4d615b,#9fb2ab);--line:light-dark(#dbe4e0,#24322e);--green:#00463c;--green2:light-dark(#00594c,#0f6b5c);--lime:#e6f5c8;--coral:#ff6f59;--card:light-dark(#f4f8f6,#152320);--chip:light-dark(#e6f5c8,#1f3a2f);--chipink:light-dark(#1d3b12,#d8f0b8)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+button,select,input{font:inherit;color:inherit}
+.wrap{max-width:880px;margin:0 auto;padding-inline:max(16px,4vw)}
+header{background:var(--green);color:#fff}
+header .wrap{padding-top:22px;padding-bottom:18px}
+h1{font:700 clamp(30px,6vw,44px)/1.05 "Inter Tight",sans-serif;letter-spacing:-.02em;margin:0}
+.sub{color:var(--lime);margin:6px 0 16px;font-size:15px}
+.lines{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.ln{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:10px;text-decoration:none;background:rgba(255,255,255,.08);border-radius:10px;padding:10px 12px;border:1px solid rgba(255,255,255,.14)}
+.ln:hover,.ln:focus-visible{background:rgba(255,255,255,.16)}
+.ln b{display:block;font:700 15px/1.2 "Inter Tight",sans-serif}
+.ln .n{font:700 clamp(22px,4.5vw,30px)/1.1 "Inter Tight",sans-serif;color:var(--lime);font-variant-numeric:tabular-nums}
+.ln small{display:block;font-size:13px;color:#cfe3da}
+.ln .n small{text-align:right;font:500 12px Inter,sans-serif}
+.bar{display:block;grid-column:1/-1;height:4px;border-radius:2px;background:rgba(255,255,255,.18);margin-top:8px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--lime)}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:4px}
+nav a{padding:13px 14px;text-decoration:none;font-weight:600;color:var(--mute);border-bottom:3px solid transparent;min-height:44px}
+nav a[aria-current=page]{color:var(--ink);border-color:var(--green2)}
+main{padding-bottom:48px}
+h2{font:700 26px/1.15 "Inter Tight",sans-serif;letter-spacing:-.01em;margin:22px 0 6px}
+.note{color:var(--mute);font-size:14px;margin:0 0 14px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 14px}
+.chip{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:8px 14px;min-height:40px;cursor:pointer;font-size:14px;font-weight:500}
+.chip[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}
+.tools{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:8px;margin-bottom:10px}
+.tools input,.tools select{width:100%;min-height:44px;font-size:16px;border:1px solid var(--line);border-radius:8px;padding:8px 10px;background:var(--bg)}
+.tog{display:flex;align-items:center;gap:8px;font-size:15px;margin:4px 0 12px;cursor:pointer}
+.tog input{width:20px;height:20px;accent-color:var(--green2)}
+.count{font-size:14px;color:var(--mute);margin:0 0 6px}
+ul.list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 4px;border-bottom:1px solid var(--line);text-decoration:none}
+.row:hover,.row:focus-visible{background:var(--card)}
+.mono{width:44px;height:44px;border-radius:10px;display:grid;place-items:center;font:700 18px "Inter Tight",sans-serif;color:#fff}
+.s-cyber{background:#00463c}.s-fintech{background:#2f5d9e}.s-marketing{background:#b5462f}.s-other{background:#5b6b66}
+.row b{font-weight:600;display:block;overflow-wrap:anywhere}
+.row span.m{display:block;font-size:14px;color:var(--mute)}
+.badge{white-space:nowrap;font-size:13px;font-weight:600;background:var(--chip);color:var(--chipink);padding:5px 10px;border-radius:999px;text-align:right}
+.badge.none{background:transparent;color:var(--mute);font-weight:500}
+.news{padding:14px 4px;border-bottom:1px solid var(--line)}
+.news .top{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-size:13px;color:var(--mute)}
+.type{font-weight:700;font-size:12px;padding:3px 8px;border-radius:6px;background:var(--chip);color:var(--chipink)}
+.type.Layoffs,.type.Closure{background:var(--coral);color:#2a0a04}
+.type.IPO{background:#2f5d9e;color:#fff}
+.amt{font:700 15px "Inter Tight",sans-serif;color:var(--ink);white-space:nowrap}
+.news a.t{display:block;font-weight:600;font-size:17px;line-height:1.35;margin:6px 0 2px;text-decoration:none}
+.news a.t:hover{text-decoration:underline}
+.news .co{font-size:14px}
+.back{display:inline-block;margin-top:16px;padding:8px 0;color:var(--mute);text-decoration:none;font-size:15px}
+.cohead{display:grid;grid-template-columns:64px minmax(0,1fr);gap:14px;align-items:center;margin-top:8px}
+.cohead .mono{width:64px;height:64px;font-size:26px;border-radius:14px}
+.cohead h2{margin:0}
+.desc{font-size:17px;margin:14px 0}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:0 0 14px}
+.facts div{background:var(--bg);padding:10px 12px}
+.facts dt{font-size:13px;color:var(--mute)}
+.facts dd{margin:0;font-weight:600;overflow-wrap:anywhere}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:8px;text-decoration:none;font-weight:600;border:1px solid var(--line)}
+.btn.p{background:var(--green);border-color:var(--green);color:#fff}
+.job{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;padding:12px 4px;border-bottom:1px solid var(--line);text-decoration:none}
+.job:hover{background:var(--card)}
+.job b{font-weight:600}
+.job span{font-size:14px;color:var(--mute)}
+.job em{font-style:normal;font-size:14px;font-weight:600;color:var(--green2);align-self:center;white-space:nowrap}
+.empty{padding:16px;background:var(--card);border-radius:10px;color:var(--mute)}
+footer{border-top:1px solid var(--line);color:var(--mute);font-size:13px;padding:18px 0 40px}
+:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+@media(max-width:600px){.lines{grid-template-columns:minmax(0,1fr)}.tools{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.tools input{grid-column:1/-1}}
+@media(prefers-reduced-motion:no-preference){.bar i{transition:width .6s ease}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>Israel Tech Portal</h1>
+  <p class="sub" id="sub">Israeli tech companies, what happened this week, and who is hiring.</p>
+  <div class="lines" id="lines"></div>
+</div></header>
+<nav aria-label="Sections"><div class="wrap">
+  <a href="#feed" id="tab-feed">This week</a>
+  <a href="#companies" id="tab-companies">Companies</a>
+</div></nav>
+<main class="wrap" id="view"><p class="note">Loading…</p></main>
+<footer><div class="wrap" id="foot">Free community project. Company list reviewed by hand; jobs pulled from public job boards; news from Globes.</div></footer>
+<script>
+{
+const SECTORS={cyber:"Cybersecurity",fintech:"Fintech",marketing:"Marketing & Ad Tech",other:"Other tech"};
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $=id=>document.getElementById(id);
+let D=null;
+const st={feedSector:"all",sector:"all",q:"",city:"",hiring:false,sort:"jobs",allLoc:false};
+try{const s=JSON.parse(localStorage.getItem("itp")||"{}");Object.assign(st,{sector:s.sector||"all",hiring:!!s.hiring,sort:s.sort||"jobs"})}catch(e){}
+const save=()=>{try{localStorage.setItem("itp",JSON.stringify({sector:st.sector,hiring:st.hiring,sort:st.sort}))}catch(e){}};
+const il=c=>c.jobs.filter(j=>j.israel).length;
+const mono=c=>`<span class="mono s-${esc(c.sector)}" aria-hidden="true">${esc(c.name.replace(/[^A-Za-z0-9]/g,"").charAt(0)||"?")}</span>`;
+const daysAgo=d=>{if(!d)return"";const [y,m,dd]=d.split("-").map(Number);const t=new Date(y,m-1,dd);const n=Math.round((new Date().setHours(0,0,0,0)-t)/864e5);return n<=0?"today":n===1?"yesterday":n+" days ago"};
+const fmtDate=d=>{const [y,m,dd]=d.split("-").map(Number);return new Date(y,m-1,dd).toLocaleDateString("en-GB",{day:"numeric",month:"short"})};
+
+function header(){
+  const by=k=>D.companies.filter(c=>c.sector===k);
+  const max=Math.max(...["cyber","fintech","marketing"].map(k=>by(k).reduce((a,c)=>a+il(c),0)),1);
+  $("lines").innerHTML=["cyber","fintech","marketing"].map(k=>{
+    const cs=by(k),jobs=cs.reduce((a,c)=>a+il(c),0),hiring=cs.filter(c=>il(c)>0).length;
+    return `<a class="ln" href="#sector-${k}"><span><b>${SECTORS[k]}</b><small>${hiring} of ${cs.length} companies hiring</small></span><span class="n">${jobs.toLocaleString()}<small>jobs in Israel</small></span><span class="bar" title="open jobs in Israel"><i style="width:${(jobs/max*100).toFixed(1)}%"></i></span></a>`}).join("");
+  const total=D.companies.reduce((a,c)=>a+il(c),0);
+  $("sub").textContent=`${D.companies.length} companies · ${total.toLocaleString()} open jobs in Israel · jobs updated ${daysAgo(D.jobsFetched)||"—"}`;
+}
+
+function newsItem(n){
+  const co=n.companyId?D.companies.find(c=>c.id===n.companyId):null;
+  return `<li class="news"><div class="top"><span class="type ${esc(n.type)}">${esc(n.type)}</span>${n.amount?`<span class="amt">${esc(n.amount)}</span>`:""}<span>${esc(SECTORS[n.sector]||"Other tech")}</span><span>${esc(fmtDate(n.date))}</span></div><a class="t" href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.title)}</a><span class="co">${co?`<a href="#co-${esc(co.id)}">${esc(co.name)}</a> · `:""}<span style="color:var(--mute)">${esc(n.source)}</span></span></li>`;
+}
+
+function feed(){
+  const items=D.news.filter(n=>st.feedSector==="all"||n.sector===st.feedSector);
+  const chips=["all","cyber","fintech","marketing","other"].map(k=>`<button class="chip" data-fs="${k}" aria-pressed="${st.feedSector===k}">${k==="all"?"All":SECTORS[k]}</button>`).join("");
+  $("view").innerHTML=`<h2>This week in Israeli tech</h2><p class="note">Funding, acquisitions, IPOs, layoffs and closures. Pulled daily and tagged automatically, so check the source before quoting.</p><div class="chips">${chips}</div>${items.length?`<ul class="list">${items.map(newsItem).join("")}</ul>`:`<p class="empty">No items in this sector yet.</p>`}`;
+  $("view").querySelectorAll("[data-fs]").forEach(b=>b.onclick=()=>{st.feedSector=b.dataset.fs;feed()});
+}
+
+function companies(){
+  const cities=[...new Set(D.companies.map(c=>c.city).filter(Boolean))].sort();
+  const chips=["all","cyber","fintech","marketing"].map(k=>`<button class="chip" data-sec="${k}" aria-pressed="${st.sector===k}">${k==="all"?"All sectors":SECTORS[k]}</button>`).join("");
+  $("view").innerHTML=`<h2>${st.sector==="all"?"Companies":esc(SECTORS[st.sector])}</h2><div class="chips">${chips}</div>
+  <div class="tools"><input id="q" type="search" placeholder="Search name or field" aria-label="Search companies" value="${esc(st.q)}"><select id="city" aria-label="City"><option value="">All cities</option>${cities.map(c=>`<option ${c===st.city?"selected":""}>${esc(c)}</option>`).join("")}</select><select id="sort" aria-label="Sort"><option value="jobs" ${st.sort==="jobs"?"selected":""}>Most jobs</option><option value="name" ${st.sort==="name"?"selected":""}>A to Z</option></select></div>
+  <label class="tog"><input type="checkbox" id="hiring" ${st.hiring?"checked":""}> Hiring in Israel now</label>
+  <p class="count" id="count"></p><ul class="list" id="rows"></ul>`;
+  const draw=()=>{
+    const q=st.q.trim().toLowerCase();
+    let cs=D.companies.filter(c=>(st.sector==="all"||c.sector===st.sector)&&(!st.city||c.city===st.city)&&(!st.hiring||il(c)>0)&&(!q||(c.name+" "+c.sub+" "+c.desc).toLowerCase().includes(q)));
+    cs.sort(st.sort==="name"?(a,b)=>a.name.localeCompare(b.name):(a,b)=>il(b)-il(a)||b.jobs.length-a.jobs.length||a.name.localeCompare(b.name));
+    $("count").textContent=`${cs.length} ${cs.length===1?"company":"companies"}`;
+    $("rows").innerHTML=cs.map(c=>{const n=il(c);return `<li><a class="row" href="#co-${esc(c.id)}">${mono(c)}<span><b>${esc(c.name)}</b><span class="m">${esc(c.sub)} · ${esc(c.city)}</span></span>${n?`<span class="badge">${n} ${n===1?"job":"jobs"}</span>`:c.board?`<span class="badge none">No Israel jobs</span>`:`<span class="badge none">Jobs n/a</span>`}</a></li>`}).join("")||`<li class="empty">No companies match. Try clearing a filter.</li>`;
+  };
+  $("view").querySelectorAll("[data-sec]").forEach(b=>b.onclick=()=>{location.hash=b.dataset.sec==="all"?"companies":"sector-"+b.dataset.sec});
+  $("q").oninput=e=>{st.q=e.target.value;draw()};
+  $("city").onchange=e=>{st.city=e.target.value;draw()};
+  $("sort").onchange=e=>{st.sort=e.target.value;save();draw()};
+  $("hiring").onchange=e=>{st.hiring=e.target.checked;save();draw()};
+  draw();
+}
+
+function company(id){
+  const c=D.companies.find(x=>x.id===id);
+  if(!c){$("view").innerHTML=`<a class="back" href="#companies">← All companies</a><p class="empty">Company not found.</p>`;return}
+  const isr=c.jobs.filter(j=>j.israel),shown=st.allLoc?c.jobs:isr;
+  const news=D.news.filter(n=>n.companyId===c.id);
+  const gd="https://www.glassdoor.com/Search/results.htm?keyword="+encodeURIComponent(c.name.replace(/\s*\(.*?\)/,""));
+  const jobsHtml=!c.board?`<p class="empty">We couldn't find a public job board for ${esc(c.name)} yet. Check their careers page on <a href="https://${esc(c.site)}" target="_blank" rel="noopener">${esc(c.site)}</a>.</p>`
+    :!shown.length?`<p class="empty">No open jobs ${st.allLoc?"":"in Israel "}right now.${!st.allLoc&&c.jobs.length?` ${c.jobs.length} elsewhere.`:""}</p>`
+    :`<ul class="list">${shown.map(j=>`<li><a class="job" href="${esc(j.url)}" target="_blank" rel="noopener"><span><b>${esc(j.title)}</b><br><span>${esc([j.team,j.location].filter(Boolean).join(" · "))}</span></span><em>Apply →</em></a></li>`).join("")}</ul>`;
+  $("view").innerHTML=`<a class="back" href="#sector-${esc(c.sector)}">← ${esc(SECTORS[c.sector])}</a>
+  <div class="cohead">${mono(c)}<div><h2>${esc(c.name)}</h2><span class="note">${esc(c.sub)}</span></div></div>
+  <p class="desc">${esc(c.desc)}</p>
+  <dl class="facts"><div><dt>Sector</dt><dd>${esc(SECTORS[c.sector])}</dd></div><div><dt>City</dt><dd>${esc(c.city)}</dd></div><div><dt>Open jobs in Israel</dt><dd>${c.board?isr.length:"n/a"}</dd></div><div><dt>Size</dt><dd style="color:var(--mute);font-weight:500">Coming soon</dd></div></dl>
+  <div class="btns"><a class="btn p" href="https://${esc(c.site)}" target="_blank" rel="noopener">Website</a><a class="btn" href="${gd}" target="_blank" rel="noopener">See reviews on Glassdoor</a></div>
+  <h2>Open jobs</h2>${c.jobs.length?`<label class="tog"><input type="checkbox" id="allloc" ${st.allLoc?"checked":""}> Show all ${c.jobs.length} jobs, all locations</label>`:""}${jobsHtml}
+  <h2>News</h2>${news.length?`<ul class="list">${news.map(newsItem).join("")}</ul>`:`<p class="empty">No recent news about ${esc(c.name)}.</p>`}
+  <p class="note" style="margin-top:18px">Jobs updated ${esc(daysAgo(D.jobsFetched))}${c.board?` from the company's ${esc(c.board)} board`:""}.</p>`;
+  const a=$("allloc");if(a)a.onchange=e=>{st.allLoc=e.target.checked;company(id)};
+  window.scrollTo(0,0);
+}
+
+function route(){
+  if(!D)return;
+  const h=location.hash.slice(1);
+  $("tab-feed").removeAttribute("aria-current");$("tab-companies").removeAttribute("aria-current");
+  if(h.startsWith("co-")){$("tab-companies").setAttribute("aria-current","page");company(h.slice(3));return}
+  if(h==="companies"||h.startsWith("sector-")){st.sector=h.startsWith("sector-")?h.slice(7):"all";save();$("tab-companies").setAttribute("aria-current","page");companies();return}
+  $("tab-feed").setAttribute("aria-current","page");feed();
+}
+
+window.addEventListener("hashchange",route);
+fetch("data.json").then(r=>r.json()).then(d=>{D=d;header();route();$("foot").textContent=`Free community project. ${d.companies.length} companies reviewed by hand. Jobs pulled from public job boards (Greenhouse, Lever, Ashby, Comeet, SmartRecruiters). News from Globes. Built ${d.built}.`}).catch(()=>{$("view").innerHTML=`<p class="empty">Couldn't load the data. Try reloading the page.</p>`});
+}
+</script>
+</body>
+</html>
