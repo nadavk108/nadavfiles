@@ -1,0 +1,217 @@
+name|website|sector|sub_sector|city|one_line_description|confidence|notes
+Check Point Software|checkpoint.com|Cybersecurity|Network & platform security|Tel Aviv|Firewall, cloud and workspace security platform for enterprises.|high|
+CyberArk|cyberark.com|Cybersecurity|Identity security|Petah Tikva|Privileged access and identity security platform.|medium|Acquisition by Palo Alto Networks announced 2025; check whether still a separate brand and employer.
+Palo Alto Networks|paloaltonetworks.com|Cybersecurity|Network & platform security|Tel Aviv|Network, cloud and SOC security platform; founded by an Israeli, large Israeli R&D.|medium|US HQ. Founder Israeli and big Tel Aviv R&D; you decide if it fits the "Israeli company" rule.
+Wiz|wiz.io|Cybersecurity|Cloud security|Tel Aviv|Cloud security platform (CNAPP).|medium|Acquired by Google (announced 2025); still runs as the Wiz brand with Israeli R&D.
+Cato Networks|catonetworks.com|Cybersecurity|SASE / network security|Tel Aviv|Cloud-native SASE platform combining networking and security.|high|
+Armis|armis.com|Cybersecurity|Exposure management|Tel Aviv|Asset visibility and exposure management for IT, OT and IoT.|medium|Acquisition by ServiceNow announced Dec 2025; check status.
+Claroty|claroty.com|Cybersecurity|OT / cyber-physical security|Tel Aviv|Security for industrial, healthcare and building systems.|high|HQ New York, R&D Tel Aviv.
+Axonius|axonius.com|Cybersecurity|Asset management|Tel Aviv|Cyber asset management and exposure platform.|high|HQ New York, R&D Tel Aviv.
+Cyera|cyera.com|Cybersecurity|Data security|Tel Aviv|AI-native data security posture management.|high|
+Island|island.io|Cybersecurity|Enterprise browser|Tel Aviv|Enterprise browser with built-in security controls.|high|HQ Dallas, R&D Tel Aviv.
+Aqua Security|aquasec.com|Cybersecurity|Cloud security|Ramat Gan|Cloud-native and container security.|high|
+Orca Security|orca.security|Cybersecurity|Cloud security|Tel Aviv|Agentless cloud security platform.|high|
+Pentera|pentera.io|Cybersecurity|Security validation|Petah Tikva|Automated penetration testing.|high|
+Transmit Security|transmitsecurity.com|Cybersecurity|Customer identity|Tel Aviv|Customer identity, passwordless and fraud prevention.|high|
+Silverfort|silverfort.com|Cybersecurity|Identity security|Tel Aviv|Identity threat protection across on-prem and cloud.|high|
+Torq|torq.io|Cybersecurity|SOC automation|Tel Aviv|AI-driven security operations automation.|high|
+Upwind|upwind.io|Cybersecurity|Cloud security|Tel Aviv|Runtime-first cloud security platform.|medium|Reports in late 2025 of acquisition talks; check status.
+Salt Security|salt.security|Cybersecurity|API security|Tel Aviv|API security and posture management.|high|
+Guardz|guardz.com|Cybersecurity|SMB / MSP security|Tel Aviv|Unified security for MSPs and small businesses.|high|
+Coro|coro.net|Cybersecurity|SMB / MSP security|Tel Aviv|Modular security platform for mid-size companies.|high|
+Sentra|sentra.io|Cybersecurity|Data security|Tel Aviv|Cloud data security posture management.|high|
+Zero Networks|zeronetworks.com|Cybersecurity|Network segmentation|Tel Aviv|Automated microsegmentation and identity segmentation.|high|
+Oligo Security|oligo.security|Cybersecurity|Application security|Tel Aviv|Runtime application and library security.|high|
+Lasso Security|lasso.security|Cybersecurity|AI security|Tel Aviv|Security for generative AI use and AI apps.|high|
+Pillar Security|pillar.security|Cybersecurity|AI security|Tel Aviv|Security platform for AI applications and agents.|medium|
+Noma Security|noma.security|Cybersecurity|AI security|Tel Aviv|Security and governance for AI agents and data.|high|
+Zenity|zenity.io|Cybersecurity|AI security|Tel Aviv|Security for AI agents and low-code apps.|high|
+Astrix Security|astrix.security|Cybersecurity|Non-human identity|Tel Aviv|Security for non-human identities and AI agents.|high|
+Oasis Security|oasis.security|Cybersecurity|Non-human identity|Tel Aviv|Non-human identity management.|high|
+Token Security|token.security|Cybersecurity|Non-human identity|Tel Aviv|Identity security for machine identities and AI agents.|medium|
+Cyolo|cyolo.io|Cybersecurity|OT secure access|Tel Aviv|Secure remote access for industrial environments.|high|
+XM Cyber|xmcyber.com|Cybersecurity|Exposure management|Tel Aviv|Attack path and exposure management.|medium|Owned by Schwarz Group, operates independently.
+Hunters|hunters.security|Cybersecurity|SOC platform|Tel Aviv|AI-driven SIEM and SOC platform.|high|
+Cymulate|cymulate.com|Cybersecurity|Security validation|Holon|Exposure validation and breach simulation.|medium|City not verified.
+SafeBreach|safebreach.com|Cybersecurity|Security validation|Tel Aviv|Breach and attack simulation.|high|
+Cynet|cynet.com|Cybersecurity|XDR / SMB security|Tel Aviv|All-in-one security platform for lean teams and MSPs.|high|
+Varonis|varonis.com|Cybersecurity|Data security|Herzliya|Data security and data access governance.|high|HQ New York, main R&D Herzliya.
+Radware|radware.com|Cybersecurity|Application & DDoS security|Tel Aviv|Application protection and DDoS mitigation.|high|
+Allot|allot.com|Cybersecurity|Network security for telcos|Hod Hasharon|Network intelligence and security for service providers.|high|
+Tufin|tufin.com|Cybersecurity|Network security policy|Tel Aviv|Network security policy management.|medium|Taken private by Turn/River in 2022; check activity.
+Checkmarx|checkmarx.com|Cybersecurity|Application security|Ramat Gan|Application security testing platform.|high|
+Akeyless|akeyless.io|Cybersecurity|Secrets management|Tel Aviv|SaaS secrets and machine identity management.|medium|City not verified.
+Legit Security|legitsecurity.com|Cybersecurity|Application security|Tel Aviv|Application security posture management.|high|
+Jit|jit.io|Cybersecurity|Application security|Tel Aviv|Developer-first security orchestration.|high|
+Cycode|cycode.com|Cybersecurity|Application security|Tel Aviv|Application security posture management.|high|
+OX Security|ox.security|Cybersecurity|Application security|Tel Aviv|Software supply chain and application security.|high|
+Apiiro|apiiro.com|Cybersecurity|Application security|Tel Aviv|Application risk management.|high|
+Mend.io|mend.io|Cybersecurity|Application security|Givatayim|Open source and application security (formerly WhiteSource).|medium|City not verified.
+Mitiga|mitiga.io|Cybersecurity|Cloud incident response|Tel Aviv|Cloud and SaaS investigation and response.|high|
+Sygnia|sygnia.co|Cybersecurity|Incident response & services|Tel Aviv|Incident response and cyber readiness services.|high|Owned by Temasek.
+Cellebrite|cellebrite.com|Cybersecurity|Digital forensics|Petah Tikva|Digital forensics and investigation software.|high|
+Cognyte|cognyte.com|Cybersecurity|Investigative analytics|Herzliya|Investigative analytics software for security agencies.|high|
+Votiro|votiro.com|Cybersecurity|Data security|Tel Aviv|File sanitization and data detection.|medium|
+Red Access|redaccess.io|Cybersecurity|Browser security|Tel Aviv|Agentless browsing security.|medium|
+Seraphic Security|seraphicsecurity.com|Cybersecurity|Browser security|Tel Aviv|Enterprise browser security.|low|May have been acquired in early 2026; check.
+LayerX|layerxsecurity.com|Cybersecurity|Browser security|Tel Aviv|Browser extension security platform.|high|
+Reco|reco.ai|Cybersecurity|SaaS security|Tel Aviv|Dynamic SaaS security.|high|
+Valence Security|valencesecurity.com|Cybersecurity|SaaS security|Tel Aviv|SaaS security posture and remediation.|medium|
+Wing Security|wing.security|Cybersecurity|SaaS security|Tel Aviv|SaaS security and shadow IT discovery.|medium|
+Grip Security|grip.security|Cybersecurity|SaaS identity|Tel Aviv|SaaS identity risk management.|high|
+Deep Instinct|deepinstinct.com|Cybersecurity|Threat prevention|Tel Aviv|Deep-learning-based malware prevention.|high|
+Morphisec|morphisec.com|Cybersecurity|Endpoint security|Beersheba|Moving target defense and ransomware prevention.|medium|
+Cybellum|cybellum.com|Cybersecurity|Product security|Tel Aviv|Product security for vehicles and connected devices.|medium|Majority owned by LG Electronics.
+Upstream Security|upstream.auto|Cybersecurity|Automotive security|Herzliya|Cybersecurity and data for connected vehicles.|high|
+Karamba Security|karambasecurity.com|Cybersecurity|Embedded security|Hod Hasharon|Embedded security for connected devices.|medium|
+Sternum|sternumiot.com|Cybersecurity|IoT security|Tel Aviv|Runtime security for IoT devices.|medium|
+KELA|kelacyber.com|Cybersecurity|Threat intelligence|Tel Aviv|Cybercrime threat intelligence.|medium|Website domain not verified.
+Intezer|intezer.com|Cybersecurity|SOC automation|Tel Aviv|AI SOC for alert triage.|medium|
+Memcyco|memcyco.com|Cybersecurity|Fraud & impersonation|Tel Aviv|Real-time protection against website impersonation fraud.|medium|
+Zafran|zafran.io|Cybersecurity|Exposure management|Tel Aviv|Threat exposure management.|high|
+Dream Security|dreamgroup.com|Cybersecurity|Critical infrastructure security|Tel Aviv|AI cybersecurity for nations and critical infrastructure.|medium|
+IONIX|ionix.io|Cybersecurity|Attack surface management|Tel Aviv|External attack surface management (formerly Cyberpion).|medium|
+Sola Security|sola.security|Cybersecurity|Security apps platform|Tel Aviv|Platform to build security apps without code.|medium|
+Descope|descope.com|Cybersecurity|Customer identity|Tel Aviv|Drag-and-drop customer authentication.|high|
+Frontegg|frontegg.com|Cybersecurity|Customer identity|Tel Aviv|Customer identity and user management for SaaS.|high|
+Cyberbit|cyberbit.com|Cybersecurity|Cyber training|Ra'anana|Cyber range and skills training.|medium|City not verified.
+BigID|bigid.com|Cybersecurity|Data security & privacy|Tel Aviv|Data discovery, security and privacy.|medium|HQ New York, Israeli founders and R&D.
+Nagomi Security|nagomisecurity.com|Cybersecurity|Security control optimization|Tel Aviv|Proactive defense by optimizing existing security tools.|medium|
+Opus Security|opus.security|Cybersecurity|Remediation|Tel Aviv|Vulnerability remediation orchestration.|medium|
+Apono|apono.io|Cybersecurity|Access management|Tel Aviv|Just-in-time cloud access management.|medium|
+Entro Security|entro.security|Cybersecurity|Non-human identity|Tel Aviv|Secrets and non-human identity security.|medium|
+Cylus|cylus.com|Cybersecurity|Rail security|Tel Aviv|Cybersecurity for railways.|medium|
+Waterfall Security|waterfall-security.com|Cybersecurity|OT security|Rosh HaAyin|Unidirectional gateways for industrial networks.|medium|
+Radiflow|radiflow.com|Cybersecurity|OT security|Tel Aviv|OT security and risk management.|medium|
+Panorays|panorays.com|Cybersecurity|Third-party risk|Tel Aviv|Third-party cyber risk management.|high|
+Hudson Rock|hudsonrock.com|Cybersecurity|Threat intelligence|Tel Aviv|Infostealer threat intelligence.|medium|
+Cyabra|cyabra.com|Cybersecurity|Disinformation detection|Tel Aviv|Detects fake accounts and disinformation online.|medium|
+ActiveFence|activefence.com|Cybersecurity|Trust & safety / AI safety|Ramat Gan|Trust and safety and AI safety for platforms.|medium|Borderline sector fit.
+Scytale|scytale.ai|Cybersecurity|GRC / compliance|Tel Aviv|Compliance automation (SOC 2, ISO).|medium|
+Anecdotes|anecdotes.ai|Cybersecurity|GRC / compliance|Tel Aviv|Data-driven GRC platform.|medium|
+Cyata|cyata.ai|Cybersecurity|AI agent identity|Tel Aviv|Identity and control for agentic AI.|low|Young company; verify.
+Clutch Security|clutch.security|Cybersecurity|Non-human identity|Tel Aviv|Non-human identity security.|medium|
+Blockaid|blockaid.io|Cybersecurity|Web3 security|Tel Aviv|Security for crypto wallets and dapps.|medium|
+SAM Seamless Network|securingsam.com|Cybersecurity|Home & SMB network security|Tel Aviv|Network security delivered through ISPs and routers.|medium|
+Cybereason|cybereason.com|Cybersecurity|EDR / XDR|Tel Aviv|Endpoint detection and response.|low|Merger/acquisition activity 2024-2025 (Trustwave, LevelBlue); may be absorbed. Check.
+Payoneer|payoneer.com|Fintech|Cross-border payments|Petah Tikva|Cross-border payments for businesses and freelancers.|high|HQ New York, main R&D Israel.
+Pagaya|pagaya.com|Fintech|Lending infrastructure|Tel Aviv|AI network for consumer credit decisions.|high|HQ New York, R&D Tel Aviv.
+Lemonade|lemonade.com|Fintech|Insurtech|Tel Aviv|AI-powered insurance (renters, home, car, pet, life).|high|HQ New York, R&D Tel Aviv.
+Next Insurance|nextinsurance.com|Fintech|Insurtech|Tel Aviv|Online insurance for small businesses.|medium|Acquired by ERGO (Munich Re) in 2025; still operating as Next.
+Melio|melio.com|Fintech|B2B payments|Tel Aviv|Accounts payable and receivable for small businesses.|medium|Acquired by Xero in 2025; still operating as Melio.
+Rapyd|rapyd.net|Fintech|Payments infrastructure|Tel Aviv|Global payments and fintech-as-a-service.|high|HQ London, large Tel Aviv R&D.
+Tipalti|tipalti.com|Fintech|Finance automation|Herzliya|Accounts payable and payouts automation.|medium|City not verified.
+Papaya Global|papayaglobal.com|Fintech|Payroll & workforce payments|Tel Aviv|Global payroll and workforce payments.|high|
+Forter|forter.com|Fintech|Fraud prevention|Tel Aviv|Fraud prevention for online merchants.|high|HQ New York, R&D Tel Aviv.
+Riskified|riskified.com|Fintech|Fraud prevention|Tel Aviv|E-commerce fraud and chargeback protection.|high|
+Fundbox|fundbox.com|Fintech|SMB lending|Tel Aviv|Working capital for small businesses.|low|Activity level unclear in 2025-26; check.
+Fireblocks|fireblocks.com|Fintech|Digital asset infrastructure|Tel Aviv|Digital asset custody and transfer infrastructure.|high|HQ New York, R&D Tel Aviv.
+Bluevine|bluevine.com|Fintech|SMB banking|Tel Aviv|Banking and credit for small businesses.|medium|US HQ, R&D Tel Aviv.
+Nayax|nayax.com|Fintech|Payments (unattended retail)|Herzliya|Cashless payments and management for vending and unattended retail.|high|
+Sapiens|sapiens.com|Fintech|Insurance software|Holon|Core software for insurers.|medium|Taken private by Advent in 2025.
+Earnix|earnix.com|Fintech|Pricing for FS|Givatayim|AI pricing and rating for insurers and banks.|medium|City not verified.
+ThetaRay|thetaray.com|Fintech|AML / compliance|Hod Hasharon|AI transaction monitoring for AML.|medium|
+Personetics|personetics.com|Fintech|Banking personalization|Tel Aviv|AI personalization engine for banks.|medium|
+FundGuard|fundguard.com|Fintech|Investment operations|Tel Aviv|Cloud investment accounting for asset managers.|high|
+StarkWare|starkware.co|Fintech|Crypto infrastructure|Netanya|Zero-knowledge proofs and the Starknet network.|high|
+Ingonyama|ingonyama.com|Fintech|Crypto infrastructure|Tel Aviv|Hardware and software acceleration for zero-knowledge proofs.|medium|
+Zengo|zengo.com|Fintech|Crypto wallet|Tel Aviv|Keyless self-custody crypto wallet.|medium|
+Bits of Gold|bitsofgold.co.il|Fintech|Crypto exchange|Tel Aviv|Israeli crypto exchange and broker.|medium|
+One Zero Digital Bank|onezerobank.com|Fintech|Digital bank|Tel Aviv|Israel's first digital bank.|high|
+Esh Bank|eshbank.co.il|Fintech|Digital bank|Tel Aviv|New Israeli digital bank.|low|Domain and launch status not verified.
+Global-e|global-e.com|Fintech|Cross-border e-commerce|Petah Tikva|Cross-border e-commerce and merchant of record.|high|Could also sit in Marketing & E-commerce.
+Mesh Payments|meshpayments.com|Fintech|Spend management|Tel Aviv|Corporate cards and spend management.|medium|
+Balance|getbalance.io|Fintech|B2B payments|Tel Aviv|B2B checkout and payment terms.|medium|Domain not verified.
+Obligo|myobligo.com|Fintech|Proptech payments|Tel Aviv|Deposit-free renting via credit.|medium|
+Lili|lili.co|Fintech|SMB banking|Tel Aviv|Banking and accounting for small businesses.|medium|HQ New York.
+Finaro|finaro.com|Fintech|Payment processing|Herzliya|Card acquiring and payments (formerly Credorax).|medium|City not verified.
+Justt|justt.ai|Fintech|Chargebacks|Tel Aviv|AI chargeback mitigation for merchants.|high|
+Chargeflow|chargeflow.io|Fintech|Chargebacks|Tel Aviv|Automated chargeback recovery for e-commerce.|medium|
+Capitolis|capitolis.com|Fintech|Capital markets|Tel Aviv|Capital optimization for banks and asset managers.|medium|HQ New York.
+Liquidity Group|liquiditygroup.com|Fintech|Lending|Tel Aviv|AI-driven growth capital lending.|medium|
+Honeycomb Insurance|honeycombinsurance.com|Fintech|Insurtech|Tel Aviv|Insurance for apartment buildings and condos.|medium|HQ Chicago, R&D Tel Aviv.
+Sproutt|sproutt.com|Fintech|Insurtech|Tel Aviv|Life insurance marketplace.|low|Activity not verified.
+Atidot|atidot.com|Fintech|Insurtech|Tel Aviv|Predictive analytics for life insurers.|medium|
+EasySend|easysend.io|Fintech|Digital onboarding|Tel Aviv|No-code digital customer journeys for financial services.|medium|
+Utila|utila.io|Fintech|Digital asset infrastructure|Tel Aviv|Digital asset operations platform.|medium|
+Fordefi|fordefi.com|Fintech|Digital asset infrastructure|Tel Aviv|Institutional MPC wallet for DeFi.|low|Possible acquisition in 2025; check.
+COTI|coti.io|Fintech|Crypto infrastructure|Tel Aviv|Privacy-focused blockchain network.|low|Crypto project; verify team in Israel.
+Orbs|orbs.com|Fintech|Crypto infrastructure|Tel Aviv|Blockchain infrastructure for DeFi.|medium|
+Fido|fido.money|Fintech|Lending (Africa)|Tel Aviv|Mobile credit and savings in Africa; R&D Tel Aviv.|medium|
+Sunbit|sunbit.com|Fintech|Point-of-sale financing|Tel Aviv|Buy-now-pay-later at service points.|medium|HQ Los Angeles, R&D Israel.
+Wobi|wobi.co.il|Fintech|Insurance comparison|Tel Aviv|Insurance and pension comparison in Israel.|medium|
+Lendbuzz|lendbuzz.com|Fintech|Lending|Tel Aviv|AI auto loans for thin-credit borrowers.|medium|HQ Boston, R&D Tel Aviv.
+eToro|etoro.com|Fintech|Trading & investing|Bnei Brak|Social investing and trading platform.|high|
+Plus500|plus500.com|Fintech|Trading & investing|Haifa|Online trading platform.|high|
+NICE Actimize|niceactimize.com|Fintech|AML / fraud|Ra'anana|Financial crime and compliance software (part of NICE).|medium|Division of NICE, not a startup.
+Trullion|trullion.com|Fintech|Accounting automation|Tel Aviv|AI accounting and audit automation.|medium|
+Nilus|nilus.com|Fintech|Treasury|Tel Aviv|AI treasury and cash management.|low|Verify.
+Datarails|datarails.com|Fintech|FP&A|Tel Aviv|FP&A automation for Excel users.|high|Finance software; borderline fintech.
+Lightico|lightico.com|Fintech|Digital onboarding|Tel Aviv|Digital customer completion for financial services.|medium|
+Novidea|novidea.com|Fintech|Insurance software|Netanya|Insurance distribution platform.|low|City not verified.
+Bridgewise|bridgewise.com|Fintech|Investment research|Tel Aviv|AI investment research and analysis.|medium|
+Splitit|splitit.com|Fintech|Point-of-sale financing|Tel Aviv|Installments on existing credit cards.|medium|
+Trustmi|trustmi.ai|Fintech|Payment security|Tel Aviv|B2B payment fraud prevention.|medium|
+BlueSnap|bluesnap.com|Fintech|Payment processing|Tel Aviv|Payment orchestration for B2B and e-commerce.|low|HQ Boston; verify Israeli R&D.
+Similarweb|similarweb.com|Marketing & Advertising Tech|Market & web intelligence|Tel Aviv|Digital market and web traffic intelligence.|high|
+Taboola|taboola.com|Marketing & Advertising Tech|Native advertising|Tel Aviv|Recommendation and native ad platform for publishers and advertisers.|high|HQ New York, large Tel Aviv R&D.
+Teads|teads.com|Marketing & Advertising Tech|Omnichannel advertising|Netanya|Omnichannel ad platform (Outbrain renamed after buying Teads in 2025).|medium|Israeli R&D from Outbrain; verify office city.
+Perion Network|perion.com|Marketing & Advertising Tech|Ad tech|Holon|Ad tech across search, CTV, retail media and display.|medium|
+Nexxen|nexxen.com|Marketing & Advertising Tech|Programmatic video|Tel Aviv|Video and CTV ad tech (DSP and SSP), formerly Tremor.|medium|
+AppsFlyer|appsflyer.com|Marketing & Advertising Tech|Measurement & attribution|Herzliya|Mobile attribution and marketing measurement.|high|
+Yotpo|yotpo.com|Marketing & Advertising Tech|E-commerce marketing|Tel Aviv|Reviews, loyalty and SMS marketing for e-commerce.|high|
+Optimove|optimove.com|Marketing & Advertising Tech|CRM marketing|Tel Aviv|Customer-led CRM marketing platform.|high|
+Bigabid|bigabid.com|Marketing & Advertising Tech|Mobile user acquisition|Tel Aviv|Mobile app growth and user acquisition.|medium|
+Lightricks|lightricks.com|Marketing & Advertising Tech|Creator tools|Jerusalem|Creator apps (Facetune) and generative video (LTX).|high|
+Skai|skai.io|Marketing & Advertising Tech|Commerce media|Tel Aviv|Omnichannel commerce media platform (formerly Kenshoo).|medium|
+Lusha|lusha.com|Marketing & Advertising Tech|Sales intelligence|Tel Aviv|B2B contact and company data for sales.|high|
+Gong|gong.io|Marketing & Advertising Tech|Revenue intelligence|Tel Aviv|Revenue AI platform for sales teams.|medium|Sales tech, borderline for marketing.
+Natural Intelligence|naturalint.com|Marketing & Advertising Tech|Performance marketing|Tel Aviv|Comparison sites and performance marketing.|medium|
+Syte|syte.ai|Marketing & Advertising Tech|E-commerce discovery|Tel Aviv|AI product discovery for retailers.|medium|
+Artlist|artlist.io|Marketing & Advertising Tech|Creator tools|Tel Aviv|Stock music, footage and creative tools for creators.|high|
+Riverside|riverside.fm|Marketing & Advertising Tech|Creator tools|Tel Aviv|Podcast and video recording and editing.|high|
+D-ID|d-id.com|Marketing & Advertising Tech|AI video|Tel Aviv|AI video avatars and digital humans.|medium|
+Pecan AI|pecan.ai|Marketing & Advertising Tech|Predictive analytics|Tel Aviv|Predictive analytics for marketing and revenue teams.|medium|
+Voyantis|voyantis.ai|Marketing & Advertising Tech|Predictive growth|Tel Aviv|Predictive LTV for ad optimization.|medium|
+Anyword|anyword.com|Marketing & Advertising Tech|AI content|Tel Aviv|AI marketing copy with performance prediction.|medium|
+Minute Media|minutemedia.com|Marketing & Advertising Tech|Publisher tech|Tel Aviv|Sports media and publisher technology.|medium|
+EX.CO|ex.co|Marketing & Advertising Tech|Publisher video|Tel Aviv|Video and content experiences for publishers.|medium|
+OpenWeb|openweb.com|Marketing & Advertising Tech|Publisher engagement|Tel Aviv|Engagement and community platform for publishers.|medium|
+Clinch|clinch.co|Marketing & Advertising Tech|Creative ad tech|Tel Aviv|Personalized ad creative at scale.|medium|
+Zoomd|zoomd.com|Marketing & Advertising Tech|User acquisition|Tel Aviv|Mobile user acquisition platform.|low|
+Rise|risecodes.com|Marketing & Advertising Tech|Ad monetization|Tel Aviv|Ad monetization tech for publishers.|low|Verify.
+Singular|singular.net|Marketing & Advertising Tech|Measurement & attribution|Tel Aviv|Marketing analytics and attribution.|medium|HQ San Francisco, R&D Tel Aviv.
+Leadspace|leadspace.com|Marketing & Advertising Tech|B2B data|Tel Aviv|B2B customer data platform.|low|Verify activity.
+Walnut|walnut.io|Marketing & Advertising Tech|Interactive demos|Tel Aviv|Interactive product demos for sales and marketing.|medium|
+Folloze|folloze.com|Marketing & Advertising Tech|B2B buyer experience|Tel Aviv|B2B buyer experience platform.|low|Verify Israeli R&D.
+CHEQ|cheq.ai|Marketing & Advertising Tech|Go-to-market security|Tel Aviv|Protection against fake traffic and ad fraud.|medium|
+Glassix|glassix.com|Marketing & Advertising Tech|Conversational commerce|Netanya|Omnichannel messaging and AI chatbots.|low|City not verified.
+Feedvisor|feedvisor.com|Marketing & Advertising Tech|Marketplace optimization|Tel Aviv|AI pricing and advertising for Amazon sellers.|low|Verify activity.
+Revuze|revuze.it|Marketing & Advertising Tech|Consumer insights|Tel Aviv|Consumer insights from product reviews.|low|
+Hexa|hexa3d.io|Marketing & Advertising Tech|E-commerce 3D|Tel Aviv|3D and AR content for e-commerce.|medium|
+Tailor Brands|tailorbrands.com|Marketing & Advertising Tech|Branding tools|Tel Aviv|AI logo, branding and small business setup.|medium|
+Wix|wix.com|Marketing & Advertising Tech|Website & e-commerce builder|Tel Aviv|Website builder and e-commerce platform.|medium|Borderline sector fit.
+Elementor|elementor.com|Marketing & Advertising Tech|Website & e-commerce builder|Ramat Gan|WordPress website builder and hosting.|medium|Borderline sector fit; city not verified.
+Duda|duda.co|Marketing & Advertising Tech|Website builder|Ra'anana|Website builder for agencies and SaaS platforms.|low|Borderline; verify Israeli office.
+Promo.com|promo.com|Marketing & Advertising Tech|Video marketing|Tel Aviv|Video marketing creation for businesses.|low|
+Wochit|wochit.com|Marketing & Advertising Tech|Video creation|Tel Aviv|Video creation for media and brands.|low|
+Brandlight|brandlight.ai|Marketing & Advertising Tech|AI search visibility|Tel Aviv|Brand visibility in AI search answers.|medium|
+Apester|apester.com|Marketing & Advertising Tech|Interactive content|Tel Aviv|Interactive content for publishers.|low|
+Bizzabo|bizzabo.com|Marketing & Advertising Tech|Event marketing|Tel Aviv|Event management and event marketing platform.|medium|HQ New York, R&D Tel Aviv.
+SundaySky|sundaysky.com|Marketing & Advertising Tech|Personalized video|Tel Aviv|Video creation and personalized video.|medium|
+Idomoo|idomoo.com|Marketing & Advertising Tech|Personalized video|Ra'anana|Personalized video at scale.|low|City not verified.
+YouAppi|youappi.com|Marketing & Advertising Tech|Mobile user acquisition|Tel Aviv|Mobile programmatic retargeting and acquisition.|low|
+Humanz|humanz.com|Marketing & Advertising Tech|Influencer marketing|Tel Aviv|Influencer marketing platform.|low|
+Bria|bria.ai|Marketing & Advertising Tech|Visual generative AI|Tel Aviv|Licensed visual generative AI for brands and developers.|medium|
+Explorium|explorium.ai|Marketing & Advertising Tech|B2B data|Tel Aviv|External B2B data for go-to-market.|medium|
+Viewbix|viewbix.com|Marketing & Advertising Tech|Ad tech|Ramat Gan|Search and digital advertising (Gix Media, Cortex).|low|
+Quicklizard|quicklizard.com|Marketing & Advertising Tech|Retail pricing|Tel Aviv|AI pricing for retailers.|low|
+Kaltura|kaltura.com|Marketing & Advertising Tech|Video platform|Tel Aviv|Video platform for enterprise and media.|low|Borderline sector fit.
+Anzu|anzu.io|Marketing & Advertising Tech|In-game advertising|Tel Aviv|Intrinsic in-game advertising platform.|medium|
+Demostack|demostack.com|Marketing & Advertising Tech|Interactive demos|Tel Aviv|Product demo platform for presales and marketing.|medium|
+Namogoo|namogoo.com|Marketing & Advertising Tech|E-commerce conversion|Herzliya|AI journey optimization for online retailers.|medium|
+Odeeo|odeeo.io|Marketing & Advertising Tech|In-game audio ads|Herzliya|Audio ad monetization for mobile games.|medium|
+Sett|sett.ai|Marketing & Advertising Tech|AI for game marketing|Tel Aviv|AI agents that build and test mobile game ad creatives.|low|Raised Series B in 2026 per israelrounds.com; verify.
+DealHub|dealhub.io|Marketing & Advertising Tech|Sales tech (CPQ)|Tel Aviv|Quote-to-revenue platform for sales teams.|low|Sales tech, borderline.
+AdExtent|adextent.com|Marketing & Advertising Tech|Ad tech|Tel Aviv|Advertising technology (details to verify).|low|Listed by Seedtable as Series A; verify what it does.
+Trendemon|trendemon.com|Marketing & Advertising Tech|B2B content personalization|Tel Aviv|Content journeys and personalization for B2B websites.|low|
